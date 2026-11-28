@@ -2,13 +2,13 @@
 "day": "2026-11-28",
 "first_run": 7421,
 "failed": 0,
-"last_run": 1795898716.4842782,
+"last_run": 1795900517.44877,
 "issues": {
 "substack": {
-"count": 408,
+"count": 409,
 "alerted": 1795882519.269916,
 "message": "The Substack check failed: Apify returned HTTP 401",
-"last_seen": 1795896916.0542583
+"last_seen": 1795900517.44877
 }
 },
 "summary_day": "2026-11-28",
