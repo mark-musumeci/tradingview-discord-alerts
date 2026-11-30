@@ -1,27 +1,6 @@
 [
 {
 "kind": "regime",
-"at": "2026-11-13T07:01:45.073938-05:00",
-"heading": "🟡 Regime: Neutral (+1/4)",
-"detail": "VIX 18.3 · 10Y-2Y +0.28 · Breadth 58% · S&P above 200-day",
-"score": 65
-},
-{
-"kind": "result",
-"at": "2026-11-13T08:35:17.001487-05:00",
-"id": "1001653880803",
-"title": "PPI MoM",
-"period": "Oct. 2026",
-"country": "US",
-"actual": 0.3,
-"forecast": 0.4,
-"previous": 1.4,
-"unit": "%",
-"scale": null,
-"date": "2026-11-13T13:30:00.000Z"
-},
-{
-"kind": "regime",
 "at": "2026-11-16T07:05:15.186081-05:00",
 "heading": "🟡 Regime: Neutral (+1/4)",
 "detail": "VIX 20.4 · 10Y-2Y +0.28 · Breadth 59% · S&P above 200-day",
@@ -669,5 +648,12 @@
 "heading": "🔴 Regime: Risk-off (-2/4)",
 "detail": "VIX 25.4 · 10Y-2Y +0.23 · Breadth 53% · S&P below 50 & 200-day",
 "score": 46
+},
+{
+"kind": "regime",
+"at": "2026-11-30T07:00:26.236917-05:00",
+"heading": "🟡 Regime: Neutral (-1/4)",
+"detail": "VIX 23.7 · 10Y-2Y +0.21 · Breadth 56% · S&P below 50 & 200-day",
+"score": 51
 }
 ]
