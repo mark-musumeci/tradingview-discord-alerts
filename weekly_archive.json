@@ -614,5 +614,29 @@
 "unit": null,
 "scale": "M",
 "date": "2026-12-01T15:00:00.000Z"
+},
+{
+"kind": "recap",
+"at": "2026-12-01T16:20:18.390997-05:00",
+"symbol": "NASDAQ:MRVL",
+"description": "Marvell Technology, Inc.",
+"market_cap_basic": 134920386706.18573,
+"earnings_per_share_fq": 1.11,
+"earnings_per_share_forecast_fq": 1.100531,
+"eps_surprise_percent_fq": 0.86040284190088,
+"revenue_fq": 3155200000,
+"revenue_forecast_fq": 3154114846,
+"revenue_surprise_percent_fq": 0.03440439086662224,
+"claims": {
+"guidance": [
+"Management expects Data Center business to more than double year over year in the fourth fiscal quarter.",
+"expects the Data Center business to more than double year over year in the fourth fiscal quarter"
+],
+"highlight": [
+"AI-driven data-center demand propelled a 52% year-over-year revenue increase to $3.155 billion.",
+"Q3 revenue rose 52% YoY on AI-driven data-center demand, while gross margin improved to 52.8%"
+]
+},
+"link": "https://www.tradingview.com/news/tradingview:1d87f3c4e1ad3:0-marvell-reports-record-3-155-billion-q3-revenue-up-52/"
 }
 ]
