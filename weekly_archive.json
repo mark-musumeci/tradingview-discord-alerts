@@ -1,29 +1,5 @@
 [
 {
-"kind": "recap",
-"at": "2026-11-18T06:25:14.956284-05:00",
-"symbol": "NYSE:LOW",
-"description": "Lowe's Companies, Inc.",
-"market_cap_basic": 123689972159.00002,
-"earnings_per_share_fq": 3.1,
-"earnings_per_share_forecast_fq": 2.879165,
-"eps_surprise_percent_fq": 7.67010574246353,
-"revenue_fq": 22756000000,
-"revenue_forecast_fq": 22393695908,
-"revenue_surprise_percent_fq": 1.6178843076571798,
-"claims": {
-"guidance": [
-"Lowe's projects FY 2026 revenue of $92.5 billion and adjusted EPS of $12.25.",
-"Full year EPS guidance: $ 12.25"
-],
-"highlight": [
-"Revenue rose 9.3% to $22.756 billion, surpassing last year’s $20.813 billion.",
-"The company's revenue for the period rose 9.3% to $22.756 billion from $20.813 billion last year."
-]
-},
-"link": "https://www.tradingview.com/news/dpa_afx:bb4cd7266c3ec:0-lowe-s-companies-inc-profit-climbs-in-q3/"
-},
-{
 "kind": "regime",
 "at": "2026-11-18T07:00:25.443578-05:00",
 "heading": "🟡 Regime: Neutral (+1/4)",
@@ -652,5 +628,25 @@
 ]
 },
 "link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3694959:0-bns-adjusted-earnings-rose-17-with-broad-segment-growth-and-8-8b-returned-to-shareholders/"
+},
+{
+"kind": "recap",
+"at": "2026-12-02T06:45:21.430484-05:00",
+"symbol": "NYSE:BMO",
+"description": "Bank Of Montreal",
+"market_cap_basic": 108147934610.46344,
+"earnings_per_share_fq": 2.680692068551842,
+"earnings_per_share_forecast_fq": 2.6563722384,
+"eps_surprise_percent_fq": 0.9155279444755298,
+"revenue_fq": 6936828167.952014,
+"revenue_forecast_fq": 7024802467.435199,
+"revenue_surprise_percent_fq": -1.2523384093859768,
+"claims": {
+"highlight": [
+"A 10% profit jump driven by strong US banking performance stood out.",
+"Bank of Montreal's quarterly profit jumps on US banking strength"
+]
+},
+"link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0WQ:0-bank-of-montreal-s-quarterly-profit-jumps-on-us-banking-strength/"
 }
 ]
