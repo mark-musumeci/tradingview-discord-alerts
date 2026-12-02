@@ -628,5 +628,29 @@
 "unit": "%",
 "scale": null,
 "date": "2026-12-02T00:30:00.000Z"
+},
+{
+"kind": "recap",
+"at": "2026-12-02T06:00:26.507670-05:00",
+"symbol": "NYSE:BNS",
+"description": "Bank Nova Scotia Halifax Pfd 3",
+"market_cap_basic": 103699020297.07411,
+"earnings_per_share_fq": 1.5482070862039417,
+"earnings_per_share_forecast_fq": 1.5428816496,
+"eps_surprise_percent_fq": 0.3451617047439989,
+"revenue_fq": 7290908959.040275,
+"revenue_forecast_fq": 7374839037.191999,
+"revenue_surprise_percent_fq": -1.1380597966743087,
+"claims": {
+"guidance": [
+"Guidance anticipates strong earnings growth in FY2027 despite trade uncertainty and other risks.",
+"FY2027 guidance anticipates strong earnings growth, while trade uncertainty, credit costs and technology risks remain key considerations."
+],
+"highlight": [
+"Interest income rose to C$5.77 billion, up from C$5.59 billion a year earlier.",
+"Scotiabank's interest income came in at C$5.77 billion ($4.05 billion) in the fourth quarter, up from C$5.59 billion in the year-ago period."
+]
+},
+"link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3694959:0-bns-adjusted-earnings-rose-17-with-broad-segment-growth-and-8-8b-returned-to-shareholders/"
 }
 ]
