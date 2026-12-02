@@ -1,36 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-11-18T07:00:25.443578-05:00",
-"heading": "🟡 Regime: Neutral (+1/4)",
-"detail": "VIX 24.2 · 10Y-2Y +0.30 · Breadth 53% · S&P above 200-day",
-"score": 52
-},
-{
-"kind": "recap",
-"at": "2026-11-18T07:00:25.443578-05:00",
-"symbol": "NYSE:TGT",
-"description": "Target Corporation",
-"market_cap_basic": 72473960439.99998,
-"earnings_per_share_fq": 2.65,
-"earnings_per_share_forecast_fq": 2.080881,
-"eps_surprise_percent_fq": 27.349906121493717,
-"revenue_fq": 27067000000,
-"revenue_forecast_fq": 26503584765,
-"revenue_surprise_percent_fq": 2.1258076595888746,
-"claims": {
-"guidance": [
-"Target expects FY2026 EPS of $10.65‑$11.40 and an operating margin around 6.2%.",
-"GAAP and adjusted EPS guidance was revised to a range of $10.65 to $11.40, incorporating about $2.14 in tariff refund benefits."
-],
-"highlight": [
-"Operating income hit $1.7 billion, aided by $301 million tariff refunds, while gross margin rose to 30.5%.",
-"Target's third-quarter operating income reached $1.7 billion, lifted by $301 million in pretax tariff refund benefits."
-]
-},
-"link": "https://www.tradingview.com/news/DJN_DN20261118002906:0-target-raises-full-year-guidance-on-strong-3q-momentum-company-talk/"
-},
-{
 "kind": "recap",
 "at": "2026-11-18T07:50:17.429929-05:00",
 "symbol": "NYSE:TJX",
@@ -648,5 +617,12 @@
 ]
 },
 "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0WQ:0-bank-of-montreal-s-quarterly-profit-jumps-on-us-banking-strength/"
+},
+{
+"kind": "regime",
+"at": "2026-12-02T07:00:30.916375-05:00",
+"heading": "🟡 Regime: Neutral (+0/4)",
+"detail": "VIX 19.5 · 10Y-2Y +0.22 · Breadth 56% · S&P above 200-day",
+"score": 57
 }
 ]
