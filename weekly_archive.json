@@ -1,30 +1,6 @@
 [
 {
 "kind": "recap",
-"at": "2026-11-18T16:35:17.811529-05:00",
-"symbol": "NASDAQ:PANW",
-"description": "Palo Alto Networks, Inc.",
-"market_cap_basic": 278316852152.3091,
-"earnings_per_share_fq": 1.05,
-"earnings_per_share_forecast_fq": 0.971719,
-"eps_surprise_percent_fq": 8.05592974923821,
-"revenue_fq": 3445000000,
-"revenue_forecast_fq": 3307029548,
-"revenue_surprise_percent_fq": 4.172035659114105,
-"claims": {
-"guidance": [
-"The company expects fiscal 2027 revenue of $14.52‑$14.57 billion, reflecting 26‑27% growth.",
-"raises its full-year fiscal 2027 revenue forecast to between $14.52 billion and $14.57 billion, representing 26% to 27% growth."
-],
-"highlight": [
-"First‑quarter revenue surged 39% year over year to $3.44 billion.",
-"First-quarter revenue surged 39% year over year to $3.44 billion."
-]
-},
-"link": "https://www.tradingview.com/news/DJN_DN20261118008029:0-palo-alto-networks-lifts-fiscal-2027-revenue-outlook-to-14-57-billion-company-talk/"
-},
-{
-"kind": "recap",
 "at": "2026-11-19T04:00:22.988894-05:00",
 "symbol": "NASDAQ:NTES",
 "description": "NetEase, Inc.",
@@ -620,5 +596,19 @@
 ]
 },
 "link": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4253966:0-snow-product-revenue-grew-45-as-non-gaap-operating-margin-reached-17/"
+},
+{
+"kind": "result",
+"at": "2026-12-02T19:40:23.315296-05:00",
+"id": "1001680887701",
+"title": "Balance of Trade",
+"period": "Oct. 2026",
+"country": "AU",
+"actual": 1.538,
+"forecast": 1.6,
+"previous": 2.775,
+"unit": "A$",
+"scale": "B",
+"date": "2026-12-03T00:30:00.000Z"
 }
 ]
