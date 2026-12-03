@@ -1,12 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-11-19T07:00:24.411379-05:00",
-"heading": "🟡 Regime: Neutral (+0/4)",
-"detail": "VIX 22.1 · 10Y-2Y +0.27 · Breadth 53% · S&P below 50 & 200-day",
-"score": 53
-},
-{
 "kind": "recap",
 "at": "2026-11-19T07:40:17.141871-05:00",
 "symbol": "NASDAQ:WMT",
@@ -614,5 +607,12 @@
 ]
 },
 "link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3695505:0-ry-revenue-grew-8-4-and-net-income-13-4-despite-rising-impaired-loans-and-uncertainty/"
+},
+{
+"kind": "regime",
+"at": "2026-12-03T07:00:25.223332-05:00",
+"heading": "🟡 Regime: Neutral (+0/4)",
+"detail": "VIX 20.9 · 10Y-2Y +0.21 · Breadth 58% · S&P above 200-day",
+"score": 57
 }
 ]
