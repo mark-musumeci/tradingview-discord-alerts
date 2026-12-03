@@ -590,5 +590,29 @@
 ]
 },
 "link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3695548:0-cm-record-earnings-and-broad-segment-growth-tempered-by-rising-uncertainty-and-sale-related-costs/"
+},
+{
+"kind": "recap",
+"at": "2026-12-03T06:20:16.841010-05:00",
+"symbol": "NYSE:RY",
+"description": "Royal Bank Of Canada",
+"market_cap_basic": 261235357679.16315,
+"earnings_per_share_fq": 2.9571989975217208,
+"earnings_per_share_forecast_fq": 2.9604595439999994,
+"eps_surprise_percent_fq": -0.11013649839893473,
+"revenue_fq": 13063944454.63609,
+"revenue_forecast_fq": 13199090490.2256,
+"revenue_surprise_percent_fq": -1.0239041522564791,
+"claims": {
+"guidance": [
+"The FY2027 outlook is tempered by trade, geopolitical and inflation uncertainty.",
+"trade, geopolitical and inflation uncertainty temper the FY2027 outlook"
+],
+"highlight": [
+"Adjusted ROE reached 17.6%, surpassing the 17%+ medium‑term objective.",
+"adjusted ROE reached 17.6%, above the 17%+ medium-term objective"
+]
+},
+"link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3695505:0-ry-revenue-grew-8-4-and-net-income-13-4-despite-rising-impaired-loans-and-uncertainty/"
 }
 ]
