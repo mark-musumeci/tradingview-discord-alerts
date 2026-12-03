@@ -1,26 +1,6 @@
 [
 {
 "kind": "recap",
-"at": "2026-11-19T07:40:17.141871-05:00",
-"symbol": "NASDAQ:WMT",
-"description": "Walmart Inc.",
-"market_cap_basic": 1010441907342,
-"earnings_per_share_fq": 0.65,
-"earnings_per_share_forecast_fq": 0.638161,
-"eps_surprise_percent_fq": 1.8551744779138877,
-"revenue_fq": 188800000000,
-"revenue_forecast_fq": 187378754213,
-"revenue_surprise_percent_fq": 0.7584882250761579,
-"claims": {
-"guidance": [
-"Walmart expects full-year revenue growth of 4.9%‑5.2% and EPS of $2.84‑$2.89.",
-"It now expects net sales to grow 4.9% to 5.2%, up from a previous range of 4% to 5%"
-]
-},
-"link": "https://www.tradingview.com/news/DJN_DN20261119004303:0-walmart-sales-rise-powered-by-e-commerce-gains-wsj/"
-},
-{
-"kind": "recap",
 "at": "2026-11-19T16:10:17.448651-05:00",
 "symbol": "NASDAQ:ROST",
 "description": "Ross Stores, Inc.",
@@ -638,5 +618,19 @@
 ]
 },
 "link": "https://www.tradingview.com/news/seekingalpha:6e14bcb5d094b:0-td-bank-q4-earnings-miss-revenue-beats-ratchets-up-cost-cutting-guidance/"
+},
+{
+"kind": "result",
+"at": "2026-12-03T10:05:14.838848-05:00",
+"id": "1001650998403",
+"title": "ISM Services PMI",
+"period": "Nov. 2026",
+"country": "US",
+"actual": 55.8,
+"forecast": 54.5,
+"previous": 54.5,
+"unit": null,
+"scale": null,
+"date": "2026-12-03T15:00:00.000Z"
 }
 ]
