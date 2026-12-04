@@ -1,13 +1,6 @@
 [
 {
 "kind": "regime",
-"at": "2026-11-20T07:00:24.743022-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 29.9 · 10Y-2Y +0.27 · Breadth 46% · S&P below 50 & 200-day",
-"score": 39
-},
-{
-"kind": "regime",
 "at": "2026-11-23T07:00:25.057008-05:00",
 "heading": "🟡 Regime: Neutral (-1/4)",
 "detail": "VIX 30.2 · 10Y-2Y +0.27 · Breadth 44% · S&P below 50 & 200-day",
@@ -567,5 +560,33 @@
 "heading": "🟡 Regime: Neutral (+0/4)",
 "detail": "VIX 20.2 · 10Y-2Y +0.21 · Breadth 58% · S&P above 200-day",
 "score": 58
+},
+{
+"kind": "result",
+"at": "2026-12-04T08:35:13.718907-05:00",
+"id": "1001626876806",
+"title": "Non Farm Payrolls",
+"period": "Nov. 2026",
+"country": "US",
+"actual": -6,
+"forecast": 90,
+"previous": 144,
+"unit": null,
+"scale": "K",
+"date": "2026-12-04T13:30:00.000Z"
+},
+{
+"kind": "result",
+"at": "2026-12-04T08:35:13.718907-05:00",
+"id": "1001626876809",
+"title": "Unemployment Rate",
+"period": "Nov. 2026",
+"country": "US",
+"actual": 4,
+"forecast": 4.1,
+"previous": 4.1,
+"unit": "%",
+"scale": null,
+"date": "2026-12-04T13:30:00.000Z"
 }
 ]
