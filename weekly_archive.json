@@ -1,12 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-11-23T07:00:25.057008-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 30.2 · 10Y-2Y +0.27 · Breadth 44% · S&P below 50 & 200-day",
-"score": 33
-},
-{
 "kind": "recap",
 "at": "2026-11-23T08:20:17.213193-05:00",
 "symbol": "NASDAQ:CRWD",
@@ -602,5 +595,12 @@
 "unit": null,
 "scale": null,
 "date": "2026-12-04T15:00:00.000Z"
+},
+{
+"kind": "regime",
+"at": "2026-12-07T07:00:28.261670-05:00",
+"heading": "🟡 Regime: Neutral (-1/4)",
+"detail": "VIX 21.9 · 10Y-2Y +0.22 · Breadth 57% · S&P below 50 & 200-day",
+"score": 54
 }
 ]
