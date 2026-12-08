@@ -1,54 +1,6 @@
 [
 {
 "kind": "recap",
-"at": "2026-11-23T08:20:17.213193-05:00",
-"symbol": "NASDAQ:CRWD",
-"description": "CrowdStrike Holdings, Inc.",
-"market_cap_basic": 234931606328.00003,
-"earnings_per_share_fq": 0.34,
-"earnings_per_share_forecast_fq": 0.311572,
-"eps_surprise_percent_fq": 9.124054793113633,
-"revenue_fq": 1583419000,
-"revenue_forecast_fq": 1528448567,
-"revenue_surprise_percent_fq": 3.5964856251522135,
-"claims": {
-"guidance": [
-"CrowdStrike now expects full-year revenue of about $6.08 billion.",
-"For the full year, CrowdStrike now guides for revenue of about $6.08 billion, up from its prior forecast of about $5.99 billion to $6.01 billion."
-],
-"highlight": [
-"CrowdStrike posted a third‑quarter profit of $24.9 million, reversing a loss from a year earlier.",
-"CrowdStrike swung to a profit of $24.9 million, or 2 cents a share, from a loss of $26.8 million"
-]
-},
-"link": "https://www.tradingview.com/news/DJN_DN20261123003820:0-crowdstrike-zscaler-post-higher-revenue-as-ai-security-demand-booms-update/"
-},
-{
-"kind": "recap",
-"at": "2026-11-23T16:20:17.781542-05:00",
-"symbol": "NYSE:HPE",
-"description": "Hewlett Packard Enterprise Company",
-"market_cap_basic": 63744855696.87657,
-"earnings_per_share_fq": 1.43,
-"earnings_per_share_forecast_fq": 1.282112,
-"eps_surprise_percent_fq": 11.534717715768982,
-"revenue_fq": 14547000000,
-"revenue_forecast_fq": 14473875734,
-"revenue_surprise_percent_fq": 0.5052155161746119,
-"claims": {
-"guidance": [
-"HPE raised its FY27 revenue guidance to $59.4‑$63.1 billion and expects adjusted earnings $5.05‑$5.35 per share.",
-"adjusted earnings to fall within a range of $5.05 to $5.35 per share"
-],
-"highlight": [
-"Revenue jumped 50% YoY to $14.5 billion, with Cloud & AI revenue up 68.6%.",
-"revenue rose 50% year-over-year to come in at $14.5B"
-]
-},
-"link": "https://www.tradingview.com/news/seekingalpha:7a91f50ac094b:0-hpe-falls-even-as-q4-results-guidance-top-estimates-by-a-wide-margin/"
-},
-{
-"kind": "recap",
 "at": "2026-11-24T06:40:17.758743-05:00",
 "symbol": "NYSE:MDT",
 "description": "Medtronic plc.",
@@ -602,5 +554,19 @@
 "heading": "🟡 Regime: Neutral (-1/4)",
 "detail": "VIX 21.9 · 10Y-2Y +0.22 · Breadth 57% · S&P below 50 & 200-day",
 "score": 54
+},
+{
+"kind": "result",
+"at": "2026-12-07T19:35:14.290686-05:00",
+"id": "1001669568502",
+"title": "NAB Business Confidence",
+"period": "Nov. 2026",
+"country": "AU",
+"actual": -19,
+"forecast": null,
+"previous": -15,
+"unit": null,
+"scale": null,
+"date": "2026-12-08T00:30:00.000Z"
 }
 ]
