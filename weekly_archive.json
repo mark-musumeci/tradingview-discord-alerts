@@ -1,54 +1,6 @@
 [
 {
 "kind": "recap",
-"at": "2026-11-24T16:15:23.543637-05:00",
-"symbol": "NYSE:DELL",
-"description": "Dell Technologies Inc.",
-"market_cap_basic": 184703608515.14136,
-"earnings_per_share_fq": 9.45,
-"earnings_per_share_forecast_fq": 6.595481,
-"eps_surprise_percent_fq": 43.27992150989441,
-"revenue_fq": 54937000000,
-"revenue_forecast_fq": 49324345249,
-"revenue_surprise_percent_fq": 11.379076037737756,
-"claims": {
-"guidance": [
-"Dell now expects $202 billion revenue for the fiscal year ending January.",
-"the company now expects $202 billion in revenue for the fiscal year that ends in January, up from a forecast of $192 billion previously"
-],
-"highlight": [
-"Dell posted a record $132.3 billion AI backlog, a company record.",
-"Dell reported a record $132.3 billion AI backlog after booking $60.2 billion in orders"
-]
-},
-"link": "https://www.tradingview.com/news/DJN_SN20261124009153:0-dell-s-stock-rises-as-the-ai-boom-helps-sales-more-than-double/"
-},
-{
-"kind": "recap",
-"at": "2026-11-24T16:20:18.481282-05:00",
-"symbol": "NASDAQ:ADSK",
-"description": "Autodesk, Inc.",
-"market_cap_basic": 53441300383.55501,
-"earnings_per_share_fq": 3.2,
-"earnings_per_share_forecast_fq": 3.068415,
-"eps_surprise_percent_fq": 4.2883703801474145,
-"revenue_fq": 2160000000,
-"revenue_forecast_fq": 2133716219.9999998,
-"revenue_surprise_percent_fq": 1.2318311007637295,
-"claims": {
-"guidance": [
-"FY27 billings and revenue outlook midpoints increased after Q3 outperformance.",
-"FY27 billings and revenue outlook midpoints increased after Q3 outperformance."
-],
-"highlight": [
-"Q3 revenue grew 17% YoY and non-GAAP operating margin reached 39%.",
-"Q3 revenue grew 17% YoY and non-GAAP operating margin reached 39%."
-]
-},
-"link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4084115:0-adsk-q3-revenue-rose-17-and-stronger-momentum-lifted-fy27-outlook-midpoints/"
-},
-{
-"kind": "recap",
 "at": "2026-11-25T06:20:17.546872-05:00",
 "symbol": "NYSE:DE",
 "description": "Deere & Company",
@@ -558,5 +510,29 @@
 ]
 },
 "link": "https://www.tradingview.com/news/seekingalpha:6aed654b2094b:0-autozone-gains-as-domestic-demand-commercial-sales-lift-quarterly-results/"
+},
+{
+"kind": "recap",
+"at": "2026-12-08T16:25:14.394770-05:00",
+"symbol": "NASDAQ:SNPS",
+"description": "Synopsys, Inc.",
+"market_cap_basic": 80450977642.08975,
+"earnings_per_share_fq": 4.42,
+"earnings_per_share_forecast_fq": 4.123985,
+"eps_surprise_percent_fq": 7.177887407446916,
+"revenue_fq": 2612353000,
+"revenue_forecast_fq": 2559810272,
+"revenue_surprise_percent_fq": 2.052602435998038,
+"claims": {
+"guidance": [
+"Synopsys projects FY2027 revenue of $11.1‑$11.2 billion, reflecting confidence from AI‑driven demand and record backlog.",
+"Company sees full-year 2027 revenue between $11.1 bln and $11.2 bln"
+],
+"highlight": [
+"Q4 revenue of $2.61 billion beat expectations, driven by AI‑accelerated demand.",
+"Q4 revenue rose yr/yr, beating analyst expectations"
+]
+},
+"link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0X2:0-synopsys-q4-revenue-beats-estimates-on-ai-demand/"
 }
 ]
