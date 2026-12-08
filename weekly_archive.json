@@ -1,30 +1,6 @@
 [
 {
 "kind": "recap",
-"at": "2026-11-24T07:20:17.518030-05:00",
-"symbol": "NASDAQ:ADI",
-"description": "Analog Devices, Inc.",
-"market_cap_basic": 183529168053,
-"earnings_per_share_fq": 4.06,
-"earnings_per_share_forecast_fq": 3.896064,
-"eps_surprise_percent_fq": 4.207733753860297,
-"revenue_fq": 4373420000,
-"revenue_forecast_fq": 4328958223,
-"revenue_surprise_percent_fq": 1.0270779875807547,
-"claims": {
-"guidance": [
-"Analog Devices forecasts Q1 2027 revenue of $4.4 billion and adjusted EPS of $3.82.",
-"For fiscal 2027’s first quarter, the company forecasts revenue of $4.4 billion, with adjusted EPS of $3.82."
-],
-"highlight": [
-"Communications revenue grew 81% and Industrial revenue grew 55% in the fourth quarter.",
-"Fourth-quarter end-market revenue growth was strongest in Communications, up 81% year over year, and Industrial, up 55%"
-]
-},
-"link": "https://www.tradingview.com/news/tradingview:8269a72a463e7:0-analog-devices-reports-record-fy2026-revenue-of-15-2-billion-up-38/"
-},
-{
-"kind": "recap",
 "at": "2026-11-24T16:15:23.543637-05:00",
 "symbol": "NYSE:DELL",
 "description": "Dell Technologies Inc.",
@@ -558,5 +534,29 @@
 "heading": "🟡 Regime: Neutral (-1/4)",
 "detail": "VIX 22.1 · 10Y-2Y +0.20 · Breadth 55% · S&P below 50 & 200-day",
 "score": 51
+},
+{
+"kind": "recap",
+"at": "2026-12-08T07:35:19.382633-05:00",
+"symbol": "NYSE:AZO",
+"description": "AutoZone, Inc.",
+"market_cap_basic": 52098349321.00001,
+"earnings_per_share_fq": 37.51,
+"earnings_per_share_forecast_fq": 35.136564,
+"eps_surprise_percent_fq": 6.754889294240604,
+"revenue_fq": 4961535000,
+"revenue_forecast_fq": 4937354408,
+"revenue_surprise_percent_fq": 0.4897479500523634,
+"claims": {
+"guidance": [
+"AutoZone plans approximately 350 additional store openings in fiscal 2027.",
+"plans approximately 350 additional openings over the remainder of fiscal 2027"
+],
+"highlight": [
+"Gross margin expanded 170 basis points to 52.7%.",
+"Gross margin expanded 170 basis points to 52.7%"
+]
+},
+"link": "https://www.tradingview.com/news/seekingalpha:6aed654b2094b:0-autozone-gains-as-domestic-demand-commercial-sales-lift-quarterly-results/"
 }
 ]
