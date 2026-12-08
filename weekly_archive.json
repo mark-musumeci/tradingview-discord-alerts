@@ -568,5 +568,19 @@
 "unit": null,
 "scale": null,
 "date": "2026-12-08T00:30:00.000Z"
+},
+{
+"kind": "result",
+"at": "2026-12-07T22:35:13.314801-05:00",
+"id": "1001651160701",
+"title": "RBA Interest Rate Decision",
+"period": "Dec. 2026",
+"country": "AU",
+"actual": 4.85,
+"forecast": 4.85,
+"previous": 4.85,
+"unit": "%",
+"scale": null,
+"date": "2026-12-08T03:30:00.000Z"
 }
 ]
