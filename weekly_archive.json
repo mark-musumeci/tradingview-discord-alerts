@@ -472,5 +472,53 @@
 "unit": "%",
 "scale": null,
 "date": "2026-12-09T19:00:00.000Z"
+},
+{
+"kind": "recap",
+"at": "2026-12-09T16:25:24.129967-05:00",
+"symbol": "NASDAQ:AVGO",
+"description": "Broadcom Inc.",
+"market_cap_basic": 1510233327381.6003,
+"earnings_per_share_fq": 3.91,
+"earnings_per_share_forecast_fq": 3.829126,
+"eps_surprise_percent_fq": 2.112074661424046,
+"revenue_fq": 35442000000,
+"revenue_forecast_fq": 34889474412,
+"revenue_surprise_percent_fq": 1.5836454899703578,
+"claims": {
+"guidance": [
+"Broadcom forecasts Q1 2027 revenue around $38.7 billion, above analysts’ $37.21 billion estimate.",
+"The company forecast first-quarter revenue of about $38.7 billion, while analysts were expecting $37.21 billion."
+],
+"highlight": [
+"Q4 revenue jumped 97% year‑over‑year, propelled by AI semiconductor sales.",
+"Q4 FY26 revenue rose 97% to $35.4B, driven by AI semiconductor growth"
+]
+},
+"link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K1Q0:0-broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand/"
+},
+{
+"kind": "recap",
+"at": "2026-12-09T16:25:24.129967-05:00",
+"symbol": "NASDAQ:ADBE",
+"description": "Adobe Inc.",
+"market_cap_basic": 80992523212.35153,
+"earnings_per_share_fq": 6.38,
+"earnings_per_share_forecast_fq": 6.329561,
+"eps_surprise_percent_fq": 0.796879909996916,
+"revenue_fq": 6866000000,
+"revenue_forecast_fq": 6829073774,
+"revenue_surprise_percent_fq": 0.5407208535451384,
+"claims": {
+"guidance": [
+"Adobe expects FY2027 revenue of $27.90‑$28.10 billion and ARR growth of about 3%.",
+"FY27 guidance calls for $27.90B–$28.10B revenue"
+],
+"highlight": [
+"Adobe posted record FY2026 revenue of $26.64 billion and operating cash flow of $10.45 billion.",
+"record FY2026 revenue of $26.64 billion"
+]
+},
+"link": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4246461:0-adbe-q4-revenue-beat-targets-but-arr-growth-lagged-as-acquisition-and-enterprise-expansion-weakened/"
 }
 ]
