@@ -1,13 +1,6 @@
 [
 {
 "kind": "regime",
-"at": "2026-11-26T07:00:25.714136-05:00",
-"heading": "🔴 Regime: Risk-off (-2/4)",
-"detail": "VIX 28.3 · 10Y-2Y +0.21 · Breadth 53% · S&P below 50 & 200-day",
-"score": 43
-},
-{
-"kind": "regime",
 "at": "2026-11-27T07:00:24.253795-05:00",
 "heading": "🔴 Regime: Risk-off (-2/4)",
 "detail": "VIX 25.4 · 10Y-2Y +0.23 · Breadth 53% · S&P below 50 & 200-day",
@@ -527,5 +520,61 @@
 "heading": "🟡 Regime: Neutral (-1/4)",
 "detail": "VIX 21.3 · 10Y-2Y +0.15 · Breadth 56% · S&P below 50 & 200-day",
 "score": 52
+},
+{
+"kind": "result",
+"at": "2026-12-10T08:35:16.319439-05:00",
+"id": "1001660738501",
+"title": "Core Inflation Rate MoM",
+"period": "Nov. 2026",
+"country": "US",
+"actual": 0.2,
+"forecast": 0.2,
+"previous": 0.3,
+"unit": "%",
+"scale": null,
+"date": "2026-12-10T13:30:00.000Z"
+},
+{
+"kind": "result",
+"at": "2026-12-10T08:35:16.319439-05:00",
+"id": "1001660738502",
+"title": "Core Inflation Rate YoY",
+"period": "Nov. 2026",
+"country": "US",
+"actual": 2.9,
+"forecast": 2.9,
+"previous": 2.6,
+"unit": "%",
+"scale": null,
+"date": "2026-12-10T13:30:00.000Z"
+},
+{
+"kind": "result",
+"at": "2026-12-10T08:35:16.319439-05:00",
+"id": "1001660738503",
+"title": "Inflation Rate MoM",
+"period": "Nov. 2026",
+"country": "US",
+"actual": -0.1,
+"forecast": -0.1,
+"previous": 0.4,
+"unit": "%",
+"scale": null,
+"date": "2026-12-10T13:30:00.000Z"
+},
+{
+"kind": "result",
+"at": "2026-12-10T08:35:16.319439-05:00",
+"id": "1001660738508",
+"title": "Inflation Rate YoY",
+"period": "Nov. 2026",
+"country": "US",
+"actual": 3.7,
+"forecast": 3.7,
+"previous": 3.7,
+"unit": "%",
+"scale": null,
+"date": "2026-12-10T13:30:00.000Z"
 }
 ]
