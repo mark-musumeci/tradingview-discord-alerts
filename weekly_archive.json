@@ -1,13 +1,6 @@
 [
 {
 "kind": "regime",
-"at": "2026-11-27T07:00:24.253795-05:00",
-"heading": "🔴 Regime: Risk-off (-2/4)",
-"detail": "VIX 25.4 · 10Y-2Y +0.23 · Breadth 53% · S&P below 50 & 200-day",
-"score": 46
-},
-{
-"kind": "regime",
 "at": "2026-11-30T07:00:26.236917-05:00",
 "heading": "🟡 Regime: Neutral (-1/4)",
 "detail": "VIX 23.7 · 10Y-2Y +0.21 · Breadth 56% · S&P below 50 & 200-day",
@@ -596,5 +589,12 @@
 ]
 },
 "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47L1NC:0-costco-beats-quarterly-estimates-on-resilient-demand/"
+},
+{
+"kind": "regime",
+"at": "2026-12-11T07:00:31.358148-05:00",
+"heading": "🔴 Regime: Risk-off (-2/4)",
+"detail": "VIX 25.1 · 10Y-2Y +0.17 · Breadth 49% · S&P below 50 & 200-day",
+"score": 41
 }
 ]
