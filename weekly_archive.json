@@ -1,12 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-12-01T07:00:26.835857-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 20.6 · 10Y-2Y +0.21 · Breadth 55% · S&P below 50 & 200-day",
-"score": 55
-},
-{
 "kind": "result",
 "at": "2026-12-01T10:05:15.837304-05:00",
 "id": "1001650049604",
@@ -620,5 +613,12 @@
 ]
 },
 "link": "https://www.tradingview.com/news/DJN_DN20261214007367:0-oracle-s-data-center-expansion-triggers-free-cash-flow-dip-company-talk/"
+},
+{
+"kind": "regime",
+"at": "2026-12-15T07:00:27.185964-05:00",
+"heading": "🟡 Regime: Neutral (-1/4)",
+"detail": "VIX 24.0 · 10Y-2Y +0.14 · Breadth 46% · S&P below 50 & 200-day",
+"score": 39
 }
 ]
