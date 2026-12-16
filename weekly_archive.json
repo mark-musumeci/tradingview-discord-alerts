@@ -1,115 +1,5 @@
 [
 {
-"kind": "result",
-"at": "2026-12-01T10:05:15.837304-05:00",
-"id": "1001650049604",
-"title": "ISM Manufacturing PMI",
-"period": "Nov. 2026",
-"country": "US",
-"actual": 55.4,
-"forecast": 55,
-"previous": 55.5,
-"unit": null,
-"scale": null,
-"date": "2026-12-01T15:00:00.000Z"
-},
-{
-"kind": "result",
-"at": "2026-12-01T10:05:15.837304-05:00",
-"id": "1001668385001",
-"title": "JOLTs Job Openings",
-"period": "Oct. 2026",
-"country": "US",
-"actual": 7.739,
-"forecast": 7.45,
-"previous": 7.525,
-"unit": null,
-"scale": "M",
-"date": "2026-12-01T15:00:00.000Z"
-},
-{
-"kind": "recap",
-"at": "2026-12-01T16:20:18.390997-05:00",
-"symbol": "NASDAQ:MRVL",
-"description": "Marvell Technology, Inc.",
-"market_cap_basic": 134920386706.18573,
-"earnings_per_share_fq": 1.11,
-"earnings_per_share_forecast_fq": 1.100531,
-"eps_surprise_percent_fq": 0.86040284190088,
-"revenue_fq": 3155200000,
-"revenue_forecast_fq": 3154114846,
-"revenue_surprise_percent_fq": 0.03440439086662224,
-"claims": {
-"guidance": [
-"Management expects Data Center business to more than double year over year in the fourth fiscal quarter.",
-"expects the Data Center business to more than double year over year in the fourth fiscal quarter"
-],
-"highlight": [
-"AI-driven data-center demand propelled a 52% year-over-year revenue increase to $3.155 billion.",
-"Q3 revenue rose 52% YoY on AI-driven data-center demand, while gross margin improved to 52.8%"
-]
-},
-"link": "https://www.tradingview.com/news/tradingview:1d87f3c4e1ad3:0-marvell-reports-record-3-155-billion-q3-revenue-up-52/"
-},
-{
-"kind": "result",
-"at": "2026-12-01T19:35:15.665012-05:00",
-"id": "1001669004604",
-"title": "GDP Growth Rate QoQ",
-"period": "Q3 2026",
-"country": "AU",
-"actual": 0.3,
-"forecast": 0.5,
-"previous": 0.4,
-"unit": "%",
-"scale": null,
-"date": "2026-12-02T00:30:00.000Z"
-},
-{
-"kind": "recap",
-"at": "2026-12-02T06:00:26.507670-05:00",
-"symbol": "NYSE:BNS",
-"description": "Bank Nova Scotia Halifax Pfd 3",
-"market_cap_basic": 103699020297.07411,
-"earnings_per_share_fq": 1.5482070862039417,
-"earnings_per_share_forecast_fq": 1.5428816496,
-"eps_surprise_percent_fq": 0.3451617047439989,
-"revenue_fq": 7290908959.040275,
-"revenue_forecast_fq": 7374839037.191999,
-"revenue_surprise_percent_fq": -1.1380597966743087,
-"claims": {
-"guidance": [
-"Guidance anticipates strong earnings growth in FY2027 despite trade uncertainty and other risks.",
-"FY2027 guidance anticipates strong earnings growth, while trade uncertainty, credit costs and technology risks remain key considerations."
-],
-"highlight": [
-"Interest income rose to C$5.77 billion, up from C$5.59 billion a year earlier.",
-"Scotiabank's interest income came in at C$5.77 billion ($4.05 billion) in the fourth quarter, up from C$5.59 billion in the year-ago period."
-]
-},
-"link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3694959:0-bns-adjusted-earnings-rose-17-with-broad-segment-growth-and-8-8b-returned-to-shareholders/"
-},
-{
-"kind": "recap",
-"at": "2026-12-02T06:45:21.430484-05:00",
-"symbol": "NYSE:BMO",
-"description": "Bank Of Montreal",
-"market_cap_basic": 108147934610.46344,
-"earnings_per_share_fq": 2.680692068551842,
-"earnings_per_share_forecast_fq": 2.6563722384,
-"eps_surprise_percent_fq": 0.9155279444755298,
-"revenue_fq": 6936828167.952014,
-"revenue_forecast_fq": 7024802467.435199,
-"revenue_surprise_percent_fq": -1.2523384093859768,
-"claims": {
-"highlight": [
-"A 10% profit jump driven by strong US banking performance stood out.",
-"Bank of Montreal's quarterly profit jumps on US banking strength"
-]
-},
-"link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0WQ:0-bank-of-montreal-s-quarterly-profit-jumps-on-us-banking-strength/"
-},
-{
 "kind": "regime",
 "at": "2026-12-02T07:00:30.916375-05:00",
 "heading": "🟡 Regime: Neutral (+0/4)",
@@ -634,5 +524,12 @@
 "unit": "%",
 "scale": null,
 "date": "2026-12-15T13:30:00.000Z"
+},
+{
+"kind": "regime",
+"at": "2026-12-16T07:00:25.481879-05:00",
+"heading": "🟡 Regime: Neutral (-1/4)",
+"detail": "VIX 24.6 · 10Y-2Y +0.16 · Breadth 43% · S&P below 50 & 200-day",
+"score": 36
 }
 ]
