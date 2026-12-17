@@ -490,5 +490,25 @@
 ]
 },
 "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S1BC:0-nike-q2-revenue-profit-fall-on-regional-channel-weakness-keeps-fy2027-profit-outlook/"
+},
+{
+"kind": "recap",
+"at": "2026-12-17T16:35:13.907478-05:00",
+"symbol": "NASDAQ:MU",
+"description": "Micron Technology, Inc.",
+"market_cap_basic": 1101360112803.8079,
+"earnings_per_share_fq": 39.93,
+"earnings_per_share_forecast_fq": 38.49583,
+"eps_surprise_percent_fq": 3.725520400521308,
+"revenue_fq": 63613000000,
+"revenue_forecast_fq": 62280087652,
+"revenue_surprise_percent_fq": 2.1401902249204627,
+"claims": {
+"highlight": [
+"Revenue surged to $63.61 billion, a more than fourfold year‑over‑year increase.",
+"Revenue surged to $63.61 billion, up from $13.64 billion a year prior and ahead of analyst expectations for $62.28 billion."
+]
+},
+"link": "https://www.tradingview.com/news/DJN_DN20261217008883:0-micron-1q-revenue-growth-soars-buyback-authorization-boosted-by-36b/"
 }
 ]
