@@ -1,12 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-12-03T07:00:25.223332-05:00",
-"heading": "🟡 Regime: Neutral (+0/4)",
-"detail": "VIX 20.9 · 10Y-2Y +0.21 · Breadth 58% · S&P above 200-day",
-"score": 57
-},
-{
 "kind": "recap",
 "at": "2026-12-03T07:20:22.329291-05:00",
 "symbol": "NYSE:TD",
@@ -452,5 +445,12 @@
 ]
 },
 "link": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4213016:0-acn-5-local-currency-growth-17-2-margin-and-fy27-revenue-outlook-held-at-3-6/"
+},
+{
+"kind": "regime",
+"at": "2026-12-17T07:00:31.868719-05:00",
+"heading": "🟡 Regime: Neutral (-1/4)",
+"detail": "VIX 22.0 · 10Y-2Y +0.20 · Breadth 44% · S&P below 50 & 200-day",
+"score": 41
 }
 ]
