@@ -1,19 +1,5 @@
 [
 {
-"kind": "result",
-"at": "2026-12-03T10:05:14.838848-05:00",
-"id": "1001650998403",
-"title": "ISM Services PMI",
-"period": "Nov. 2026",
-"country": "US",
-"actual": 55.8,
-"forecast": 54.5,
-"previous": 54.5,
-"unit": null,
-"scale": null,
-"date": "2026-12-03T15:00:00.000Z"
-},
-{
 "kind": "regime",
 "at": "2026-12-04T07:00:24.703455-05:00",
 "heading": "🟡 Regime: Neutral (+0/4)",
@@ -480,5 +466,29 @@
 "unit": null,
 "scale": "M",
 "date": "2026-12-17T13:30:00.000Z"
+},
+{
+"kind": "recap",
+"at": "2026-12-17T16:30:26.979942-05:00",
+"symbol": "NYSE:NKE",
+"description": "Nike, Inc.",
+"market_cap_basic": 50515355734.56265,
+"earnings_per_share_fq": 0.37,
+"earnings_per_share_forecast_fq": 0.385855,
+"eps_surprise_percent_fq": -4.109056510865482,
+"revenue_fq": 11023000000,
+"revenue_forecast_fq": 11109183641,
+"revenue_surprise_percent_fq": -0.7757873466230875,
+"claims": {
+"guidance": [
+"Nike expects fiscal 2027 revenue to decline in the high‑single digit range.",
+"Nike expects fiscal 2027 revenue to decline in the high-single digit range"
+],
+"highlight": [
+"Gross margin expanded 20 basis points to 40.8% despite lower sales.",
+"Gross margin expanded 20 basis points to 40.8%"
+]
+},
+"link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S1BC:0-nike-q2-revenue-profit-fall-on-regional-channel-weakness-keeps-fy2027-profit-outlook/"
 }
 ]
