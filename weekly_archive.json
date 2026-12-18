@@ -1,12 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-12-04T07:00:24.703455-05:00",
-"heading": "🟡 Regime: Neutral (+0/4)",
-"detail": "VIX 20.2 · 10Y-2Y +0.21 · Breadth 58% · S&P above 200-day",
-"score": 58
-},
-{
 "kind": "result",
 "at": "2026-12-04T08:35:13.718907-05:00",
 "id": "1001626876806",
@@ -510,5 +503,12 @@
 ]
 },
 "link": "https://www.tradingview.com/news/DJN_DN20261217008883:0-micron-1q-revenue-growth-soars-buyback-authorization-boosted-by-36b/"
+},
+{
+"kind": "regime",
+"at": "2026-12-18T07:00:27.363316-05:00",
+"heading": "🟡 Regime: Neutral (-1/4)",
+"detail": "VIX 20.8 · 10Y-2Y +0.18 · Breadth 47% · S&P below 50 & 200-day",
+"score": 48
 }
 ]
