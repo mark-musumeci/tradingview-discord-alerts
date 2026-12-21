@@ -1,55 +1,6 @@
 [
 {
 "kind": "result",
-"at": "2026-12-04T08:35:13.718907-05:00",
-"id": "1001626876806",
-"title": "Non Farm Payrolls",
-"period": "Nov. 2026",
-"country": "US",
-"actual": -6,
-"forecast": 90,
-"previous": 144,
-"unit": null,
-"scale": "K",
-"date": "2026-12-04T13:30:00.000Z"
-},
-{
-"kind": "result",
-"at": "2026-12-04T08:35:13.718907-05:00",
-"id": "1001626876809",
-"title": "Unemployment Rate",
-"period": "Nov. 2026",
-"country": "US",
-"actual": 4,
-"forecast": 4.1,
-"previous": 4.1,
-"unit": "%",
-"scale": null,
-"date": "2026-12-04T13:30:00.000Z"
-},
-{
-"kind": "result",
-"at": "2026-12-04T10:05:14.792542-05:00",
-"id": "1001652127105",
-"title": "Michigan Consumer Sentiment Prel",
-"period": "Dec. 2026",
-"country": "US",
-"actual": 55.7,
-"forecast": 53,
-"previous": 51,
-"unit": null,
-"scale": null,
-"date": "2026-12-04T15:00:00.000Z"
-},
-{
-"kind": "regime",
-"at": "2026-12-07T07:00:28.261670-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 21.9 · 10Y-2Y +0.22 · Breadth 57% · S&P below 50 & 200-day",
-"score": 54
-},
-{
-"kind": "result",
 "at": "2026-12-07T19:35:14.290686-05:00",
 "id": "1001669568502",
 "title": "NAB Business Confidence",
@@ -510,5 +461,12 @@
 "heading": "🟡 Regime: Neutral (-1/4)",
 "detail": "VIX 20.8 · 10Y-2Y +0.18 · Breadth 47% · S&P below 50 & 200-day",
 "score": 48
+},
+{
+"kind": "regime",
+"at": "2026-12-21T07:00:34.001440-05:00",
+"heading": "🟡 Regime: Neutral (+0/4)",
+"detail": "VIX 17.6 · 10Y-2Y +0.17 · Breadth 49% · S&P below 50 & 200-day",
+"score": 53
 }
 ]
