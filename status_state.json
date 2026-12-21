@@ -2,7 +2,7 @@
 "day": "2026-12-21",
 "first_run": 14103,
 "failed": 0,
-"last_run": 1797855930.5308235,
+"last_run": 1797858043.819578,
 "issues": {
 "substack": {
 "count": 928,
@@ -11,7 +11,7 @@
 "last_seen": 1797855021.3847885
 }
 },
-"summary_day": "2026-12-20",
+"summary_day": "2026-12-21",
 "yesterday": {
 "runs": 293,
 "failed": 0
