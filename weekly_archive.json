@@ -1,40 +1,5 @@
 [
 {
-"kind": "result",
-"at": "2026-12-07T19:35:14.290686-05:00",
-"id": "1001669568502",
-"title": "NAB Business Confidence",
-"period": "Nov. 2026",
-"country": "AU",
-"actual": -19,
-"forecast": null,
-"previous": -15,
-"unit": null,
-"scale": null,
-"date": "2026-12-08T00:30:00.000Z"
-},
-{
-"kind": "result",
-"at": "2026-12-07T22:35:13.314801-05:00",
-"id": "1001651160701",
-"title": "RBA Interest Rate Decision",
-"period": "Dec. 2026",
-"country": "AU",
-"actual": 4.85,
-"forecast": 4.85,
-"previous": 4.85,
-"unit": "%",
-"scale": null,
-"date": "2026-12-08T03:30:00.000Z"
-},
-{
-"kind": "regime",
-"at": "2026-12-08T07:00:27.735971-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 22.1 · 10Y-2Y +0.20 · Breadth 55% · S&P below 50 & 200-day",
-"score": 51
-},
-{
 "kind": "recap",
 "at": "2026-12-08T07:35:19.382633-05:00",
 "symbol": "NYSE:AZO",
@@ -468,5 +433,12 @@
 "heading": "🟡 Regime: Neutral (+0/4)",
 "detail": "VIX 17.6 · 10Y-2Y +0.17 · Breadth 49% · S&P below 50 & 200-day",
 "score": 53
+},
+{
+"kind": "regime",
+"at": "2026-12-22T07:00:38.296920-05:00",
+"heading": "🟡 Regime: Neutral (+0/4)",
+"detail": "VIX 17.8 · 10Y-2Y +0.16 · Breadth 50% · S&P below 50 & 200-day",
+"score": 54
 }
 ]
