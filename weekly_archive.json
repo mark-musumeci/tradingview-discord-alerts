@@ -1,60 +1,5 @@
 [
 {
-"kind": "recap",
-"at": "2026-12-08T07:35:19.382633-05:00",
-"symbol": "NYSE:AZO",
-"description": "AutoZone, Inc.",
-"market_cap_basic": 52098349321.00001,
-"earnings_per_share_fq": 37.51,
-"earnings_per_share_forecast_fq": 35.136564,
-"eps_surprise_percent_fq": 6.754889294240604,
-"revenue_fq": 4961535000,
-"revenue_forecast_fq": 4937354408,
-"revenue_surprise_percent_fq": 0.4897479500523634,
-"claims": {
-"guidance": [
-"AutoZone plans approximately 350 additional store openings in fiscal 2027.",
-"plans approximately 350 additional openings over the remainder of fiscal 2027"
-],
-"highlight": [
-"Gross margin expanded 170 basis points to 52.7%.",
-"Gross margin expanded 170 basis points to 52.7%"
-]
-},
-"link": "https://www.tradingview.com/news/seekingalpha:6aed654b2094b:0-autozone-gains-as-domestic-demand-commercial-sales-lift-quarterly-results/"
-},
-{
-"kind": "recap",
-"at": "2026-12-08T16:25:14.394770-05:00",
-"symbol": "NASDAQ:SNPS",
-"description": "Synopsys, Inc.",
-"market_cap_basic": 80450977642.08975,
-"earnings_per_share_fq": 4.42,
-"earnings_per_share_forecast_fq": 4.123985,
-"eps_surprise_percent_fq": 7.177887407446916,
-"revenue_fq": 2612353000,
-"revenue_forecast_fq": 2559810272,
-"revenue_surprise_percent_fq": 2.052602435998038,
-"claims": {
-"guidance": [
-"Synopsys projects FY2027 revenue of $11.1‑$11.2 billion, reflecting confidence from AI‑driven demand and record backlog.",
-"Company sees full-year 2027 revenue between $11.1 bln and $11.2 bln"
-],
-"highlight": [
-"Q4 revenue of $2.61 billion beat expectations, driven by AI‑accelerated demand.",
-"Q4 revenue rose yr/yr, beating analyst expectations"
-]
-},
-"link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0X2:0-synopsys-q4-revenue-beats-estimates-on-ai-demand/"
-},
-{
-"kind": "regime",
-"at": "2026-12-09T07:00:27.021419-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 22.7 · 10Y-2Y +0.19 · Breadth 56% · S&P below 50 & 200-day",
-"score": 51
-},
-{
 "kind": "result",
 "at": "2026-12-09T10:05:14.716991-05:00",
 "id": "1001658836001",
@@ -440,5 +385,12 @@
 "heading": "🟡 Regime: Neutral (+0/4)",
 "detail": "VIX 17.8 · 10Y-2Y +0.16 · Breadth 50% · S&P below 50 & 200-day",
 "score": 54
+},
+{
+"kind": "regime",
+"at": "2026-12-23T07:00:33.306326-05:00",
+"heading": "🟡 Regime: Neutral (+0/4)",
+"detail": "VIX 17.2 · 10Y-2Y +0.17 · Breadth 51% · S&P below 50 & 200-day",
+"score": 55
 }
 ]
