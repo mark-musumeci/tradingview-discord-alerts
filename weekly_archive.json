@@ -1,19 +1,5 @@
 [
 {
-"kind": "regime",
-"at": "2026-12-11T07:00:31.358148-05:00",
-"heading": "🔴 Regime: Risk-off (-2/4)",
-"detail": "VIX 25.1 · 10Y-2Y +0.17 · Breadth 49% · S&P below 50 & 200-day",
-"score": 41
-},
-{
-"kind": "regime",
-"at": "2026-12-14T07:00:28.249919-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 23.4 · 10Y-2Y +0.12 · Breadth 48% · S&P below 50 & 200-day",
-"score": 42
-},
-{
 "kind": "recap",
 "at": "2026-12-14T16:25:16.960768-05:00",
 "symbol": "NYSE:ORCL",
@@ -317,5 +303,12 @@
 "heading": "🟢 Regime: Risk-on (+2/4)",
 "detail": "VIX 14.8 · 10Y-2Y +0.17 · Breadth 56% · S&P above 50 & 200-day",
 "score": 62
+},
+{
+"kind": "regime",
+"at": "2026-12-28T07:00:32.768520-05:00",
+"heading": "🟢 Regime: Risk-on (+2/4)",
+"detail": "VIX 17.2 · 10Y-2Y +0.18 · Breadth 56% · S&P above 50 & 200-day",
+"score": 59
 }
 ]
