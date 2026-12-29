@@ -1,36 +1,5 @@
 [
 {
-"kind": "recap",
-"at": "2026-12-14T16:25:16.960768-05:00",
-"symbol": "NYSE:ORCL",
-"description": "Oracle Corporation",
-"market_cap_basic": 306639459113.8383,
-"earnings_per_share_fq": 2.04,
-"earnings_per_share_forecast_fq": 1.88796,
-"eps_surprise_percent_fq": 8.053136718998282,
-"revenue_fq": 22089000000,
-"revenue_forecast_fq": 21318853021,
-"revenue_surprise_percent_fq": 3.6125160121952695,
-"claims": {
-"guidance": [
-"Oracle expects to return to positive free cash flow in the second half of fiscal 2028.",
-"returning to positive free cash flow in the second half of fiscal 2028"
-],
-"highlight": [
-"Cloud Infrastructure revenue jumped 146% to $10 billion, driving total revenue above guidance.",
-"Cloud Infrastructure revenue jumped 146% to $10 billion in its fiscal second quarter"
-]
-},
-"link": "https://www.tradingview.com/news/DJN_DN20261214007367:0-oracle-s-data-center-expansion-triggers-free-cash-flow-dip-company-talk/"
-},
-{
-"kind": "regime",
-"at": "2026-12-15T07:00:27.185964-05:00",
-"heading": "🟡 Regime: Neutral (-1/4)",
-"detail": "VIX 24.0 · 10Y-2Y +0.14 · Breadth 46% · S&P below 50 & 200-day",
-"score": 39
-},
-{
 "kind": "result",
 "at": "2026-12-15T08:35:14.503526-05:00",
 "id": "1001653880603",
@@ -310,5 +279,12 @@
 "heading": "🟢 Regime: Risk-on (+2/4)",
 "detail": "VIX 17.2 · 10Y-2Y +0.18 · Breadth 56% · S&P above 50 & 200-day",
 "score": 59
+},
+{
+"kind": "regime",
+"at": "2026-12-29T07:00:36.376301-05:00",
+"heading": "🟢 Regime: Risk-on (+2/4)",
+"detail": "VIX 16.0 · 10Y-2Y +0.21 · Breadth 56% · S&P above 50 & 200-day",
+"score": 61
 }
 ]
