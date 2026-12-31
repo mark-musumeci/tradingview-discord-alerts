@@ -5,10 +5,10 @@
 "last_run": 1798695922.3903399,
 "issues": {
 "substack": {
-"count": 1161,
+"count": 1162,
 "alerted": 1798679440.240762,
 "message": "The Substack check failed: Apify returned HTTP 401",
-"last_seen": 1798693823.6189404
+"last_seen": 1798697424.1523957
 }
 },
 "summary_day": "2026-12-30",
